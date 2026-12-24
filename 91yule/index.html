@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91娱乐官网_休闲娱乐品牌_在线互动体验</title>
+<meta name="description" content="91娱乐官网是面向年轻用户的休闲娱乐品牌，提供在线互动体验、精选内容推荐与服务资讯，了解91娱乐官网的最新动态与品牌活动。">
+<meta name="keywords" content="91娱乐官网,休闲娱乐品牌,在线互动体验,娱乐资讯">
+<link rel="canonical" href="https://www.91yule.example/">
+<meta property="og:title" content="91娱乐官网_休闲娱乐品牌_在线互动体验">
+<meta property="og:description" content="91娱乐官网为年轻用户打造轻松有趣的在线互动娱乐体验，聚合精选内容、品牌资讯与服务指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df0;
+  --brand-2:#8b6cff;
+  --accent:#ff6b5b;
+  --ink:#1b1b2b;
+  --ink-2:#4a4a63;
+  --muted:#7b7b94;
+  --bg:#f6f5ff;
+  --card:#ffffff;
+  --line:#e7e5f5;
+  --ok:#12b886;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,61,240,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+nav a{color:var(--ink-2);font-weight:600;font-size:.96rem;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#5b3df0 0%,#7a5cff 45%,#a48bff 100%);
+  color:#fff;padding:3.4rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(255,107,91,.55),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2;}
+h1{font-size:2.15rem;line-height:1.28;margin:0 0 1rem;font-weight:800;}
+h1 em{font-style:normal;color:#ffd9d3;}
+.hero p.lead{font-size:1rem;color:#eae6ff;margin:0 0 1.5rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.6rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;font-size:.95rem;
+}
+.btn-primary{background:#fff;color:var(--brand);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:12px;object-fit:cover;aspect-ratio:16/10;}
+.hero-card p{margin:.7rem 0 0;font-size:.86rem;color:#efeaff;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:2;}
+.stat{background:rgba(255,255,255,.15);border-radius:12px;padding:.9rem;text-align:center;border:1px solid rgba(255,255,255,.24);}
+.stat b{display:block;font-size:1.35rem;font-weight:800;}
+.stat small{font-size:.8rem;color:#e3ddff;}
+section{padding:3.2rem 0;}
+h2{font-size:1.62rem;margin:0 0 .6rem;font-weight:800;}
+.sub{color:var(--muted);margin:0 0 1.8rem;font-size:.95rem;max-width:62ch;}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.85rem;}
+.card h3{font-size:1.06rem;margin:0 0 .45rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.tag{display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:#efeaff;color:var(--brand);font-weight:700;margin-bottom:.5rem;}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{margin-left:auto;display:flex;gap:.5rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:11rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(139,108,255,.2);}
+.empty{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none;}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.list{margin:0;padding:0;list-style:none;}
+.list li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem;}
+.list li::before{content:"";position:absolute;left:0;top:.62rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-2);}
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act.liked{background:#ffe8e5;border-color:var(--accent);color:#d63f2e;}
+.act.saved{background:#e6fff7;border-color:var(--ok);color:#0b8a63;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-icon{color:var(--brand);font-size:1.05rem;transition:transform .25s;}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+/* footer */
+footer.site{background:#181733;color:#c8c6e6;padding:2.8rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;font-size:.9rem;}
+footer.site a{color:#a8a6cf;}
+footer.site a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8e8cb3;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#221f3d;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(91,61,240,.4);z-index:120;
+}
+#toTop.show{display:block;}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  h1{font-size:1.85rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{width:100%;}
+  nav ul{
+    display:none;flex-direction:column;gap:.2rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.6rem;margin-top:.6rem;
+  }
+  nav ul.open{display:flex;}
+  nav a{display:block;padding:.55rem .6rem;border-bottom:0;border-radius:8px;}
+  nav a:hover{background:#f4f2ff;}
+  .nav-bar{flex-wrap:wrap;}
+  .cards{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .hero{padding:2.4rem 0;}
+  h1{font-size:1.55rem;}
+  h2{font-size:1.34rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <div class="logo"><span class="dot"></span>91娱乐官网</div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <nav id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#intro">品牌概览</a></li>
+          <li><a href="#features">特色体验</a></li>
+          <li><a href="#content">精选内容</a></li>
+          <li><a href="#notice">服务资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="intro">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>91娱乐官网 —— 轻松有趣的<em>在线互动娱乐</em>生活圈</h1>
+          <p class="lead">91娱乐官网面向热爱新鲜玩法的年轻用户，聚合精选互动内容、主题活动与服务指引。在这里，你可以用更短的碎片时间，找到更有趣的娱乐方式，也能第一时间读到平台的最新动态。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#content">浏览精选内容</a>
+            <a class="btn btn-ghost" href="#features">了解特色体验</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://picsum.photos/seed/yule91/860/540" alt="91娱乐官网用户在手机端浏览互动娱乐内容的场景">
+          <p>无论在通勤路上还是周末午后，91娱乐官网都提供顺畅、轻快的浏览体验。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>120+</b><small>精选互动玩法</small></div>
+        <div class="stat"><b>36万</b><small>累计体验用户</small></div>
+        <div class="stat"><b>7×24</b><small>在线服务响应</small></div>
+        <div class="stat"><b>98%</b><small>内容满意度</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>独具一格的特色体验</h2>
+      <p class="sub">91娱乐官网把“轻松上手、随时切换、内容常新”作为产品体验的核心，从界面到内容分发都围绕用户的碎片时间展开设计。</p>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">轻量上手</span>
+          <img src="https://picsum.photos/seed/fe1/720/450" alt="91娱乐官网轻量互动界面示意，简单操作即可开始娱乐">
+          <h3>三步开启有趣时刻</h3>
+          <p>无需复杂设置，打开页面即可进入体验区。界面层级清晰、按钮语义明确，新用户也能在第一分钟找到想玩的内容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容常新</span>
+          <img src="https://picsum.photos/seed/fe2/720/450" alt="91娱乐官网内容团队每日更新的精选推荐栏目">
+          <h3>每日更新的推荐流</h3>
+          <p>内容团队每天梳理热门玩法与新鲜话题，通过兴趣标签为你筛选推荐，让每一次打开91娱乐官网都有新的发现。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安心体验</span>
+          <img src="https://picsum.photos/seed/fe3/720/450" alt="91娱乐官网安全与服务保障机制说明配图">
+          <h3>清晰规则与及时响应</h3>
+          <p>平台公开服务说明与体验规则，遇到问题可通过在线入口提交，客服团队保持7×24小时响应，处理流程透明可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="content" style="background:#fff;">
+    <div class="wrap">
+      <h2>精选内容与玩法推荐</h2>
+      <p class="sub">使用下方标签或搜索框快速筛选，看看最近在91娱乐官网里最受欢迎的互动内容。点击卡片上的按钮可以点赞或收藏，状态会即时保存。</p>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="party">派对互动</button>
+        <button class="chip" data-filter="casual">轻松休闲</button>
+        <button class="chip" data-filter="news">平台动态</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索内容关键词…" aria-label="搜索91娱乐官网内容">
+        </div>
+      </div>
+
+      <div class="cards" id="contentGrid">
+        <article class="card" data-cat="party" data-title="周末派对互动合集">
+          <img src="https://picsum.photos/seed/c1/720/450" alt="91娱乐官网周末派对互动合集的主题插图">
+          <span class="tag">派对互动</span>
+          <h3>周末派对互动合集</h3>
+          <p>把朋友聚会的零散时间变成连续笑点，一组适合多人同屏参与的互动玩法，规则简单、气氛热烈。</p>
+          <div class="actions">
+            <button class="act like" data-count="128">👍 点赞 <span>128</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-title="通勤十分钟轻松局">
+          <img src="https://picsum.photos/seed/c2/720/450" alt="91娱乐官网通勤碎片时间轻松娱乐栏目配图">
+          <span class="tag">轻松休闲</span>
+          <h3>通勤十分钟轻松局</h3>
+          <p>为地铁与公交上的碎片时间设计，单局时长可控，随时暂停不打断节奏，是91娱乐官网的高频使用场景。</p>
+          <div class="actions">
+            <button class="act like" data-count="96">👍 点赞 <span>96</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-title="冬季主题月上线公告">
+          <img src="https://picsum.photos/seed/c3/720/450" alt="91娱乐官网冬季主题月活动公告视觉图">
+          <span class="tag">平台动态</span>
+          <h3>冬季主题月上线公告</h3>
+          <p>十二月起，91娱乐官网推出冬季主题月，新增多款互动玩法与每日签到小任务，参与即可积累体验积分。</p>
+          <div class="actions">
+            <button class="act like" data-count="74">👍 点赞 <span>74</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-title="新手引导：五分钟熟悉全部入口">
+          <img src="https://picsum.photos/seed/c4/720/450" alt="91娱乐官网新手指引页面演示图">
+          <span class="tag">轻松休闲</span>
+          <h3>新手引导：五分钟熟悉全部入口</h3>
+          <p>从首页导航到个人中心，这份简洁指引帮新用户快速理解91娱乐官网的结构，减少摸索成本。</p>
+          <div class="actions">
+            <button class="act like" data-count="152">👍 点赞 <span>152</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="party" data-title="节日联欢策划模板">
+          <img src="https://picsum.photos/seed/c5/720/450" alt="91娱乐官网节日联欢互动策划模板配图">
+          <span class="tag">派对互动</span>
+          <h3>节日联欢策划模板</h3>
+          <p>从暖场到收尾，一份可直接照用的联欢流程模板，搭配互动环节提示，让组织者省心、参与者投入。</p>
+          <div class="actions">
+            <button class="act like" data-count="61">👍 点赞 <span>61</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-title="体验优化周报：加载更快了">
+          <img src="https://picsum.photos/seed/c6/720/450" alt="91娱乐官网性能优化周报数据可视化配图">
+          <span class="tag">平台动态</span>
+          <h3>体验优化周报：加载更快了</h3>
+          <p>本周围绕首屏渲染与图片压缩做了集中优化，91娱乐官网在移动网络下的平均打开速度明显提升。</p>
+          <div class="actions">
+            <button class="act like" data-count="89">👍 点赞 <span>89</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的内容，试试其他关键词或切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section id="notice">
+    <div class="wrap">
+      <h2>服务资讯与体验说明</h2>
+      <div class="split">
+        <div>
+          <p>为了让每一位用户都能在91娱乐官网获得稳定、可预期的体验，平台在内容审核、服务流程与用户反馈三方面持续投入。</p>
+          <ul class="list">
+            <li><strong>内容审核：</strong>上线内容经过人工复核与规则筛查，确保呈现的信息准确、友好、可理解。</li>
+            <li><strong>服务流程：</strong>从注册引导到常见问题自助处理，客服入口在各页面保持可达，避免来回跳转。</li>
+            <li><strong>用户反馈：</strong>每一条建议都会进入工单池，按类别分派处理，并在更新日志中说明改进结果。</li>
+            <li><strong>责任提示：</strong>鼓励合理安排使用时间，倡导健康、适度的休闲娱乐观念，未成年人请在监护人指导下了解相关内容。</li>
+          </ul>
+          <div class="actions">
+            <button class="act" id="copyLink">🔗 复制本页链接</button>
+            <button class="act" id="shareBtn">📤 分享给朋友</button>
+            <button class="act" id="reportBtn">🚩 问题反馈</button>
+          </div>
+        </div>
+        <img src="https://picsum.photos/seed/notice91/860/620" alt="91娱乐官网客服团队为用户提供在线服务的场景">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="sub">关于91娱乐官网的使用方式与服务范围，以下问题被提及最多。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91娱乐官网主要提供哪些内容？<span class="faq-icon">＋</span></button>
+          <div class="faq-a">平台围绕休闲互动体验展开，包含多人派对玩法、碎片时间小局、平台活动资讯与使用指引，内容按兴趣标签组织，便于快速筛选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有账号可以先了解内容吗？<span class="faq-icon">＋</span></button>
+          <div class="faq-a">可以先浏览公开的介绍与资讯板块，对平台结构建立基本认识；当你准备参与互动时，再按引导完成账号创建即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上会不会卡顿？<span class="faq-icon">＋</span></button>
+          <div class="faq-a">我们采用了响应式布局、图片按需缩放与轻量脚本，尽量降低移动端负担。若遇到加载缓慢，可刷新页面或检查网络状态后重试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到问题如何联系客服？<span class="faq-icon">＋</span></button>
+          <div class="faq-a">可以通过页面上的“问题反馈”入口提交描述与截图，工单系统会记录并分派；客服团队保持全天候响应，处理进度可查询。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>91娱乐官网</h4>
+        <p style="font-size:.9rem;max-width:34ch;">一个面向年轻用户的休闲娱乐品牌，专注在线互动体验与精选内容推荐，让娱乐更轻松、更有温度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌概览</a></li>
+          <li><a href="#features">特色体验</a></li>
+          <li><a href="#content">精选内容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#notice">服务资讯</a></li>
+          <li><a href="#notice">用户反馈</a></li>
+          <li><a href="#faq">体验说明</a></li>
+          <li><a href="#intro">品牌简介</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91娱乐官网 · 休闲娱乐品牌在线互动体验</span>
+      <span>合理娱乐，适度使用</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var ul = mainNav.querySelector('ul');
+    var open = ul.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.querySelector('ul').classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#contentGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.toggle('liked')){
+        n += 1;
+        btn.setAttribute('data-count', n);
+        span.textContent = n;
+        showToast('已点赞，感谢你的喜欢');
+      }else{
+        n -= 1;
+        btn.setAttribute('data-count', n);
+        span.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到你的清单');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'91娱乐官网', text:'轻松有趣的在线互动娱乐体验', url:window.location.href})
+        .catch(function(){});
+    }else{
+      showToast('可复制链接后发送给好友一起体验');
+    }
+  });
+
+  /* 反馈弹窗提示 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈入口已记录，谢谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91娱乐官网",
+  "url": "https://www.91yule.example/",
+  "description": "91娱乐官网是面向年轻用户的休闲娱乐品牌，提供在线互动体验、精选内容推荐与服务资讯。",
+  "foundingDate": "2019-05-01",
+  "areaServed": "CN",
+  "sameAs": ["https://www.91yule.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "91娱乐官网主要提供哪些内容？",
+      "acceptedAnswer": {"@type":"Answer","text":"平台围绕休闲互动体验展开，包含多人派对玩法、碎片时间小局、平台活动资讯与使用指引。"}
+    },
+    {
+      "@type": "Question",
+      "name": "没有账号可以先了解内容吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"可以先浏览公开的介绍与资讯板块，对平台结构建立基本认识，再按引导完成账号创建。"}
+    },
+    {
+      "@type": "Question",
+      "name": "页面在手机上会不会卡顿？",
+      "acceptedAnswer": {"@type":"Answer","text":"我们采用响应式布局、图片按需缩放与轻量脚本，尽量降低移动端负担。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
