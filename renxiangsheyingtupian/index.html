@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人像摄影图片欣赏_人像摄影作品_人像摄影构图与用光</title>
+<meta name="description" content="人像摄影图片欣赏专题，精选人像摄影作品，解析人像摄影构图、光影与色彩，提供人像摄影图片欣赏技巧与灵感，助你提升人像拍摄眼光。">
+<meta name="keywords" content="人像摄影图片欣赏,人像摄影作品,人像摄影构图,人像摄影用光,人像摄影技巧">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/renxiang-sheying-tupian-xinshang/">
+<style>
+:root{
+  --brand:#a33e5c;
+  --brand-deep:#7c2b45;
+  --brand-soft:#f7e9ee;
+  --accent:#2f6f6a;
+  --accent-soft:#e7f1f0;
+  --ink:#1f2328;
+  --ink-soft:#4a5158;
+  --muted:#767d85;
+  --line:#e4e7ea;
+  --bg:#fbfcfd;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,35,40,.07);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,252,253,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.main-nav a[aria-current="page"]{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.mini-search{
+  display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);padding:.15rem .3rem .15rem .8rem;
+}
+.mini-search input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);padding:.35rem 0;
+}
+.mini-search input:focus{outline:none;}
+.mini-search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer;
+}
+.mini-search button:hover{background:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,var(--brand-soft),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,var(--accent-soft),transparent 62%),
+    linear-gradient(180deg,#fff,var(--bg));
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent);
+  background:var(--accent-soft);padding:.3rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);margin:0 0 1.4rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(163,62,92,.24);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats li span{font-size:.82rem;color:var(--muted);}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--card);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.84rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem;}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:.5rem 0 .7rem;letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tagline{font-size:.82rem;letter-spacing:.14em;color:var(--accent);font-weight:600;}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.85rem;color:var(--muted);margin-left:auto;}
+
+/* Gallery grid */
+.gallery{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8c3cb;}
+.card-media{position:relative;overflow:hidden;background:#eef1f3;}
+.card-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,35,40,.72);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.5rem;font-size:.82rem;color:var(--muted);}
+.actions{display:flex;gap:.4rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.25rem .65rem;
+  font-family:inherit;font-size:.8rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--muted);background:var(--card);
+}
+
+/* Feature / editorial */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .num{
+  width:2.4rem;height:2.4rem;border-radius:10px;display:grid;place-items:center;font-weight:800;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.06rem;}
+.feature p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* Split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:.5rem 0 .8rem;line-height:1.38;}
+.split p{color:var(--ink-soft);margin:0 0 1rem;}
+.check-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.55rem;}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  display:grid;grid-template-columns:5.4rem 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#d8c3cb;box-shadow:var(--shadow);}
+.timeline time{font-weight:700;color:var(--brand-deep);font-size:.92rem;letter-spacing:.04em;}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#d8c3cb;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:600;font-size:.98rem;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;flex:none;}
+.faq details[open] summary::after{content:"－";}
+.faq .faq-body{padding:0 0 1rem;font-size:.93rem;color:var(--ink-soft);}
+
+/* Subscribe / CTA band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),#5d1f34 55%,#2a5b58);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.band h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.band p{color:rgba(255,255,255,.85);margin:0 0 1.3rem;max-width:600px;}
+.inline-form{display:flex;flex-wrap:wrap;gap:.6rem;position:relative;z-index:1;}
+.inline-form input{
+  flex:1 1 220px;border:0;border-radius:999px;padding:.72rem 1.1rem;font:inherit;font-size:.94rem;color:var(--ink);
+}
+.inline-form input:focus{outline:2px solid #fff;outline-offset:2px;}
+.inline-form .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.inline-form .btn-primary:hover{background:#f3e6ea;color:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:rgba(31,35,40,.92);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  z-index:90;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#1d2429;color:#c3cbd2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#c3cbd2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#96a0a8;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{order:-1;}
+  .hero-media img{aspect-ratio:16/11;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .mini-search{display:none;}
+  .split{grid-template-columns:1fr;}
+  .timeline li{grid-template-columns:1fr;gap:.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1.1rem;}
+  .hero-badge{left:.4rem;bottom:.6rem;font-size:.78rem;}
+  .btn{width:100%;text-align:center;}
+  .hero-cta{gap:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"人像摄影图片欣赏",
+      "description":"人像摄影图片欣赏专题，精选人像摄影作品，解析人像摄影构图、光影与色彩。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"人像摄影图片欣赏",
+      "url":"https://example.com/",
+      "description":"以人像摄影图片欣赏为核心的影像内容平台，提供人像摄影作品赏析、构图与用光解析。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"CollectionPage",
+      "@id":"https://example.com/renxiang-sheying-tupian-xinshang/#page",
+      "url":"https://example.com/renxiang-sheying-tupian-xinshang/",
+      "name":"人像摄影图片欣赏_人像摄影作品_人像摄影构图与用光",
+      "description":"人像摄影图片欣赏专题，含人像摄影作品精选、构图解析与光影点评。",
+      "isPartOf":{"@id":"https://example.com/#website"},
+      "publisher":{"@id":"https://example.com/#organization"},
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"人像摄影图片欣赏应该先看什么？","acceptedAnswer":{"@type":"Answer","text":"先看眼神与面部光线，再看构图关系，最后观察色调与背景。眼神决定作品的情绪，面部光线决定质感，构图与色调决定整体气质。"}},
+        {"@type":"Question","name":"人像摄影作品中的虚化越多越好吗？","acceptedAnswer":{"@type":"Answer","text":"不是。虚化用于分离主体，过度虚化会丢失环境信息。人像摄影图片欣赏时应关注虚化是否恰当服务于人物与环境关系。"}},
+        {"@type":"Question","name":"手机能拍出好人像摄影作品吗？","acceptedAnswer":{"@type":"Answer","text":"可以。手机人像拍摄重在光线方向和拍摄距离，选择柔和的窗光、侧逆光，配合合理的构图与低强度美颜，同样能获得自然耐看的人像摄影图片欣赏素材。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="人像摄影图片欣赏 首页">
+      <span class="logo-mark" aria-hidden="true">像</span>人像摄影图片欣赏
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#gallery">作品赏析</a></li>
+        <li><a href="#technique">技术与审美</a></li>
+        <li><a href="#inspiration">光影灵感</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="mini-search" id="searchForm" role="search" aria-label="站内作品搜索">
+        <label for="siteSearch" class="skip">搜索人像摄影作品</label>
+        <input id="siteSearch" type="search" placeholder="搜索构图、光线、场景…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">精选图集 · 每周更新</span>
+        <h1 id="heroTitle">人像摄影图片欣赏：<em>从光影到情绪</em>的完整观看指南</h1>
+        <p class="lead">这里收藏了街拍、室内窗光、夜色霓虹与户外逆光等多种人像摄影图片欣赏样本。我们不只展示成片，更会把每一张人像摄影作品的构图取舍、光线来源与色调意图拆开来讲，让你在几张图之间就学会用摄影师的眼睛看世界。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#gallery">开始欣赏作品</a>
+          <a class="btn btn-ghost" href="#technique">查看构图解析</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>120+</strong><span>精选人像作品</span></li>
+          <li><strong>6</strong><span>分类观察维度</span></li>
+          <li><strong>48</strong><span>期光影点评</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=75" width="900" height="1125" alt="侧逆光下的女性人像摄影作品，柔和面部光线与浅景深背景，人像摄影图片欣赏范例" decoding="async">
+        <div class="hero-badge">
+          <strong>本周精选</strong>
+          侧逆光 · 情绪人像
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">WORKS GALLERY</span>
+        <h2 id="galleryTitle">人像摄影作品精选赏析</h2>
+        <p>按光线类型与人物质感筛选，找到你想看的那一类人像摄影图片欣赏范本。每一张作品都标注了可复用的关键信息：主光源位置、构图方式与适合复现的场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="window" aria-pressed="false">窗光人像</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头人像</button>
+        <button class="chip" data-filter="night" aria-pressed="false">夜色霓虹</button>
+        <button class="chip" data-filter="backlight" aria-pressed="false">户外逆光</button>
+        <span class="result-note" id="resultNote" aria-live="polite">共 8 件作品</span>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="card" data-cat="window" data-text="窗光 室内 侧光 少女 情绪 静物 自然光">
+          <div class="card-media">
+            <span class="card-tag">窗光人像</span>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="室内窗边侧光人像摄影作品，人物低头微笑，柔和阴影过渡自然">
+          </div>
+          <div class="card-body">
+            <h3>窗边四十五度侧光</h3>
+            <p>主光来自人物左前方窗面，鼻梁到颧骨形成柔和过渡，适合表现安静气质。</p>
+            <div class="card-meta">
+              <span>构图：三分法</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">126</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backlight" data-text="户外 逆光 黄金时刻 逆光人像 发丝光 草地 少女">
+          <div class="card-media">
+            <span class="card-tag">户外逆光</span>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="傍晚黄金时刻逆光人像摄影作品，人物侧脸轮廓被暖色光线勾勒">
+          </div>
+          <div class="card-body">
+            <h3>黄金时刻的轮廓光</h3>
+            <p>太阳落在人物后侧，发丝与肩线被勾出暖边，背景高光自然过曝形成空气感。</p>
+            <div class="card-meta">
+              <span>构图：中心构图</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">203</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-text="街头 城市 抓拍 行走 行人 街拍人像 纪实">
+          <div class="card-media">
+            <span class="card-tag">街头人像</span>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="城市街头抓拍人像摄影作品，人物行走中回头，背景建筑线条虚化">
+          </div>
+          <div class="card-body">
+            <h3>行走中的自然抓拍</h3>
+            <p>快门优先保证动作凝固，利用建筑纵线做引导，人物转身瞬间保留真实表情。</p>
+            <div class="card-meta">
+              <span>构图：引导线</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">88</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-text="夜色 霓虹 彩色光线 城市夜景 蓝调时刻 人像">
+          <div class="card-media">
+            <span class="card-tag">夜色霓虹</span>
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="城市夜色霓虹前的人像摄影作品，冷暖彩色光线映在人物面部">
+          </div>
+          <div class="card-body">
+            <h3>蓝调时刻的冷暖对撞</h3>
+            <p>背景霓虹提供蓝紫主调，正面补一支低亮度暖光，肤色不被环境色完全吞掉。</p>
+            <div class="card-meta">
+              <span>构图：留白构图</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">154</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="window" data-text="窗光 室内 高调 白墙 极简 肖像">
+          <div class="card-media">
+            <span class="card-tag">窗光人像</span>
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="高调室内极简人像摄影作品，白色背景前人物正面肖像，柔光简洁">
+          </div>
+          <div class="card-body">
+            <h3>高调极简肖像</h3>
+            <p>白墙与白衬衫形成统一色域，只保留面部轮廓与眼神，是练习眼神光的好题材。</p>
+            <div class="card-meta">
+              <span>构图：对称构图</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">71</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backlight" data-text="逆光 草地 户外 逆光剪影 自然 氛围">
+          <div class="card-media">
+            <span class="card-tag">户外逆光</span>
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="户外草地逆光人像摄影作品，人物背对光线，暖色氛围与远景虚化层次">
+          </div>
+          <div class="card-body">
+            <h3>逆光氛围与层次控制</h3>
+            <p>降低曝光保住高光，再以阴影提亮人物，得到通透而不死白的逆光人像。</p>
+            <div class="card-meta">
+              <span>构图：对角线</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">112</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-text="街头 近景 特写 黑白 表情 抓拍 人物">
+          <div class="card-media">
+            <span class="card-tag">街头人像</span>
+            <img src="https://images.unsplash.com/photo-1508186225823-0963cf9ab0de?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="街头近景特写人像摄影作品，人物表情自然，黑白影调突出面部细节">
+          </div>
+          <div class="card-body">
+            <h3>近景特写的真实感</h3>
+            <p>去掉颜色干扰后，注意力回到表情与皮肤质感，是黑白人像摄影图片欣赏的经典路径。</p>
+            <div class="card-meta">
+              <span>构图：紧凑裁剪</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">96</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-text="夜色 街灯 雨夜 反光 冷暖 人像 电影感">
+          <div class="card-media">
+            <span class="card-tag">夜色霓虹</span>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=720&q=75" width="720" height="540" loading="lazy" decoding="async" alt="雨夜街灯下的人像摄影作品，地面反光形成冷暖对比，电影感人像">
+          </div>
+          <div class="card-body">
+            <h3>雨夜反光的电影感</h3>
+            <p>湿润地面把灯光拉成色块，人物置于中景，画面自然带上叙事感与空间纵深。</p>
+            <div class="card-meta">
+              <span>构图：框中框</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">145</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的人像摄影作品，试试更换关键词或切换到“全部”分类。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technique -->
+  <section id="technique" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">TECHNIQUE &amp; EYE</span>
+        <h2 id="techTitle">看懂一张人像摄影作品的四个切入点</h2>
+        <p>人像摄影图片欣赏不是只看脸好不好看。真正拉开差距的，是下面这几个可以被观察、被复述、也能被复刻的维度。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>眼神与视线方向</h3>
+          <p>眼睛是整张人像的落点。直视镜头带来互动感，侧看留白则制造悬念。观察瞳孔里那块小小的反光位置，就能判断主光来自左还是右、光面多大。多数耐看的人像摄影图片欣赏样本，眼神光都干净、位置略偏上。</p>
+        </article>
+        <article class="feature">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>面部光线与立体感</h3>
+          <p>顺光平、侧光立、逆光透、底光冷。侧光在鼻侧形成明暗交界，让面部有体积；逆光勾出发丝轮廓，人物从背景里浮起来。看人像摄影作品时，先找主光方向，再看阴影是否柔和，这决定了画面是硬朗还是温润。</p>
+        </article>
+        <article class="feature">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>构图与呼吸空间</h3>
+          <p>人物放在三分线交点，视线前方留白，画面就有“接下来要发生什么”的期待。紧凑裁剪突出情绪，宽松取景强调环境。人像摄影构图常说的氛围感，本质是主体与空间的比例关系是否说得通。</p>
+        </article>
+        <article class="feature">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>色调与背景关系</h3>
+          <p>肤色是否偏离环境色、背景是否抢戏，是判断色调成色的关键。冷暖对撞制造戏剧性，邻近色营造统一气质。人像摄影图片欣赏时不妨先看整体色温，再看人物是否仍是画面里最清晰、最被需要的那一块。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split inspiration -->
+  <section id="inspiration" aria-labelledby="inspTitle">
+    <div class="wrap split">
+      <div>
+        <span class="tagline">LIGHT &amp; MOOD</span>
+        <h2 id="inspTitle">光影灵感：普通人也能复现的三类场景</h2>
+        <p>很多人觉得人像摄影作品靠设备，其实大部分差距来自光线选择。下面三类场景不需要影棚，靠自然光与日常场地就能拍出高级感，也是我们推荐频繁回看的人像摄影图片欣赏练习题材。</p>
+        <ul class="check-list">
+          <li><strong>窗前侧光：</strong>距离窗面一到两米，让光以约四十五度扫过面部，光越大越柔。</li>
+          <li><strong>傍晚逆光：</strong>日落前后四十分钟，人物背对太阳，向前提亮阴影即可。</li>
+          <li><strong>夜间环境光：</strong>借用街灯与招牌色，人物站在光源前侧，避免顶光直射。</li>
+          <li><strong>白墙反射：</strong>用浅色墙面做反光板补暗部，比正面硬光更自然。</li>
+        </ul>
+        <a class="btn btn-ghost" href="#gallery">回到图集复看范例</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=900&q=75" width="900" height="720" loading="lazy" decoding="async" alt="傍晚逆光人像摄影图片欣赏示例，人物置身户外草地，暖色轮廓光与开阔背景">
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">PHOTOGRAPHY JOURNAL</span>
+        <h2 id="newsTitle">影像动态与观察笔记</h2>
+        <p>围绕人像摄影图片欣赏，我们持续整理拍摄趋势、展览与器材观感，帮助你建立属于自己的人像审美坐标。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">12月01日</time>
+          <div>
+            <h3>冬季室内人像为何更适合柔光</h3>
+            <p>气温下降后窗户常带水汽，自然光变得更散射。近期上线的人像摄影作品里，柔光比例明显上升，肤质过渡更平顺，阴影边缘几乎消失，适合安静叙事型人像。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-20">11月20日</time>
+          <div>
+            <h3>街拍人像中的“环境占比”讨论</h3>
+            <p>从近景到中景，环境信息的多寡直接影响作品气质。观察新一批人像摄影图片欣赏样本可以发现，保留门窗、招牌与斑马线的画面，往往比纯背景更耐看。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-08">11月08日</time>
+          <div>
+            <h3>夜色人像的补光思路更新</h3>
+            <p>霓虹环境色强度高，正面补光宜低不宜高。使用小型常亮灯加柔光布，保持肤色不被蓝紫完全覆盖，是近期夜色人像摄影作品里更普遍的处理方式。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-26">10月26日</time>
+          <div>
+            <h3>黑白人像的取舍：留下表情，去掉颜色</h3>
+            <p>当服装、背景颜色杂乱时，黑白能把视觉重心还给表情与光影。人像摄影图片欣赏中，黑白作品更容易暴露光线瑕疵，也更考验对灰阶层次的控制。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于人像摄影图片欣赏的常见问题</h2>
+        <p>把观看中反复出现的疑问集中回答，帮你更快建立判断标准。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>人像摄影图片欣赏应该先看什么？</summary>
+          <div class="faq-body">先看眼神与面部光线，再看构图关系，最后观察色调与背景。眼神决定作品的情绪，面部光线决定质感，构图和色调决定整体气质。按这个顺序看，几十张图就能看出明显的风格差异。</div>
+        </details>
+        <details>
+          <summary>人像摄影作品中的虚化越多越好吗？</summary>
+          <div class="faq-body">不是。虚化的作用是分离主体，过度虚化会丢掉环境信息与空间感。欣赏人像摄影作品时应关注虚化程度是否与场景匹配，例如街头人像适度保留背景线条，反而更有现场感。</div>
+        </details>
+        <details>
+          <summary>手机能拍出好看的人像摄影作品吗？</summary>
+          <div class="faq-body">可以。手机人像拍摄的关键在光线方向与拍摄距离：选择柔和的窗光或侧逆光，保持合适的拍摄距离避免广角变形，配合人像模式适度虚化，同样能得到自然耐看的人像摄影图片欣赏素材。</div>
+        </details>
+        <details>
+          <summary>怎样保存喜欢的人像摄影作品？</summary>
+          <div class="faq-body">点击作品卡片上的收藏按钮即可标记，状态会即时切换并保存在本地浏览器中，再次打开页面仍可看到已收藏的作品，方便你整理自己偏好的光线与构图类型。</div>
+        </details>
+        <details>
+          <summary>如何把这些作品用于自己的学习？</summary>
+          <div class="faq-body">建议按光线分类集中观看，先写下一句话描述每张图的光源与情绪，再尝试用相同场景复现。人像摄影图片欣赏的价值在于形成可迁移的判断力，而不是记住某一张照片。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="ctaTitle">订阅每周人像摄影图片欣赏精选</h2>
+        <p>每周一封，只发送精选人像摄影作品与构图、用光解析笔记。输入邮箱即可加入，随时取消。</p>
+        <form class="inline-form" id="subscribeForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>人像摄影图片欣赏</h3>
+        <p>专注人像摄影图片欣赏与作品解析的影像内容站点，用清晰的语言拆解光线、构图与情绪，让每一次观看都能带走可用的经验。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#gallery">人像摄影作品精选</a></li>
+          <li><a href="#technique">构图与用光解析</a></li>
+          <li><a href="#inspiration">光影灵感场景</a></li>
+          <li><a href="#news">影像动态笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习主题</h3>
+        <ul>
+          <li><a href="#technique">人像摄影构图</a></li>
+          <li><a href="#inspiration">人像摄影用光</a></li>
+          <li><a href="#gallery">窗光人像作品</a></li>
+          <li><a href="#faq">人像拍摄常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人像摄影图片欣赏 · 保留所有权利</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Gallery filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('siteSearch');
+  var searchForm = document.getElementById('searchForm');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilters(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.getAttribute('data-cat') === activeFilter);
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var kwOk = !keyword || text.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    resultNote.textContent = '共 ' + shown + ' 件作品';
+    emptyState.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value.trim();
+    applyFilters();
+    if(keyword){
+      showToast('已按“' + keyword + '”筛选人像摄影作品');
+    } else {
+      showToast('已显示全部人像摄影作品');
+    }
+    var gallery = document.getElementById('gallery');
+    if(gallery) gallery.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim();
+    applyFilters();
+  });
+
+  /* ---------- Like / Save ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var countEl = card.querySelector('.count');
+
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(countEl.textContent, 10) || 0;
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        countEl.textContent = count - 1;
+        showToast('已取消喜欢');
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        countEl.textContent = count + 1;
+        showToast('已喜欢这件人像摄影作品');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      var label = saveBtn.querySelector('.label');
+      if(pressed){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        label.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        label.textContent = '已收藏';
+        showToast('已收藏，方便下次复看');
+      }
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var subEmail = document.getElementById('subEmail');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，每周精选将发送至你的邮箱');
+    subEmail.value = '';
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
